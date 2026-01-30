@@ -1,0 +1,9 @@
+(A)initializing stage
+git init 
+
+staging and unstaging 
+git add . (to stage)
+git status (to check the status of your repository)
+git rm --cached "name of file"(unstaged)
+
+(B) Commit stage(store the changes of your work)
